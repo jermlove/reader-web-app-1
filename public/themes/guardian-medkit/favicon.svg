@@ -1,0 +1,15 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Guardian Shield Favicon - Minimal 32x32 -->
+  
+  <!-- Simplified shield -->
+  <path d="M16 4 C16 4 12 5 10 7 C8 9 7 11 7 14 C7 17 8 20 10 22 C12 24 15 26 16 26 C17 26 20 24 22 22 C24 20 25 17 25 14 C25 11 24 9 22 7 C20 5 16 4 16 4Z" 
+        fill="#FF6FAE" stroke="#143650" stroke-width="1.5"/>
+  
+  <!-- Medical cross - simplified -->
+  <rect x="14.5" y="11" width="3" height="10" rx="0.5" fill="white"/>
+  <rect x="11" y="14.5" width="10" height="3" rx="0.5" fill="white"/>
+  
+  <!-- Minimal antler hints -->
+  <path d="M10 6 Q8 4 7 3" stroke="#FF8FB7" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M22 6 Q24 4 25 3" stroke="#FF8FB7" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+</svg>

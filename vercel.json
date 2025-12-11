@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "npm run dev",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+  "regions": ["iad1"],
+  "env": {
+    "NEXT_PUBLIC_AZURE_AD_CLIENT_ID": "@azure_ad_client_id",
+    "NEXT_PUBLIC_AZURE_AD_AUTHORITY": "@azure_ad_authority",
+    "NEXT_PUBLIC_AZURE_AD_REDIRECT_URI": "@azure_ad_redirect_uri"
+  }
+}

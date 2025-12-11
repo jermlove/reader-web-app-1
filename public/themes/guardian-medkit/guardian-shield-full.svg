@@ -1,0 +1,28 @@
+<svg width="280" height="80" viewBox="0 0 280 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Guardian Shield Logo - Horizontal lockup with medical cross -->
+  
+  <!-- Shield with antler arcs -->
+  <g id="shield-mark">
+    <!-- Main shield body -->
+    <path d="M40 15 C40 15 30 17 25 20 C20 23 18 28 18 35 C18 45 20 52 25 58 C30 64 37 68 40 69 C43 68 50 64 55 58 C60 52 62 45 62 35 C62 28 60 23 55 20 C50 17 40 15 40 15Z" 
+          fill="#FF6FAE" stroke="#143650" stroke-width="2"/>
+    
+    <!-- Medical cross -->
+    <rect x="37" y="28" width="6" height="20" rx="1" fill="white"/>
+    <rect x="30" y="35" width="20" height="6" rx="1" fill="white"/>
+    
+    <!-- Abstract antler arcs (curved lines, no character features) -->
+    <path d="M25 18 Q20 12 18 8" stroke="#FF8FB7" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M55 18 Q60 12 62 8" stroke="#FF8FB7" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <path d="M22 16 Q18 12 17 9" stroke="#6DDCFF" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <path d="M58 16 Q62 12 63 9" stroke="#6DDCFF" stroke-width="2" stroke-linecap="round" fill="none"/>
+  </g>
+  
+  <!-- Wordmark -->
+  <text x="85" y="45" font-family="'Segoe UI', 'Arial', sans-serif" font-size="24" font-weight="700" fill="#143650">
+    GUARDIAN
+  </text>
+  <text x="85" y="65" font-family="'Segoe UI', 'Arial', sans-serif" font-size="14" font-weight="400" fill="#0D63B8">
+    Identity Protection
+  </text>
+</svg>

@@ -1,0 +1,33 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Guardian MedKit Dark Background - Midnight Sea to Deep Whale Blue gradient -->
+  
+  <defs>
+    <!-- Primary gradient: Midnight Sea to Deep Whale Blue -->
+    <linearGradient id="darkGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0C1A29;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0E2238;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#012B49;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Subtle accent overlay -->
+    <radialGradient id="darkAccent" cx="70%" cy="40%">
+      <stop offset="0%" style="stop-color:#FF6FAE;stop-opacity:0.12" />
+      <stop offset="100%" style="stop-color:#FF6FAE;stop-opacity:0" />
+    </radialGradient>
+  </defs>
+  
+  <!-- Base gradient background -->
+  <rect width="1920" height="1080" fill="url(#darkGradient)"/>
+  
+  <!-- Accent glow for warmth -->
+  <rect width="1920" height="1080" fill="url(#darkAccent)"/>
+  
+  <!-- Subtle abstract shield shapes (darker mode texture) -->
+  <g opacity="0.05">
+    <circle cx="280" cy="150" r="100" fill="#FF8FB7"/>
+    <circle cx="1650" cy="920" r="140" fill="#6DDCFF"/>
+    <circle cx="940" cy="180" r="70" fill="#FF6FAE"/>
+    <ellipse cx="1720" cy="280" rx="110" ry="75" fill="#FF8FB7" transform="rotate(30 1720 280)"/>
+    <ellipse cx="180" cy="880" rx="115" ry="80" fill="#6DDCFF" transform="rotate(-20 180 880)"/>
+  </g>
+</svg>
