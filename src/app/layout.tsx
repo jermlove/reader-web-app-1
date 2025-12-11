@@ -8,7 +8,7 @@
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 import { AuthProvider } from '@/lib/AuthProvider';
-import '../styles/globals.css';
+import '../../styles/globals.css';
 import '../../styles/guardian-theme.css';
 
 const inter = Inter({ subsets: ['latin'] });
